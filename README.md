@@ -26,9 +26,3 @@ Notas:
 - `draft: true` oculta el post hasta que se cambie a `false`.
 - Imágenes: dejarlas junto al post (`content/posts/mi-post/captura.png`) y enlazarlas solo por el nombre del fichero.
 
-## Trabajar en local (opcional)
-
-Requiere [Hugo](https://gohugo.io/installation/) instalado en tu ordenador. Desde la carpeta del repo:
-
-- `hugo new posts/mi-post/index.md` crea un post nuevo con la plantilla.
-- `hugo server -D` lo previsualiza en http://localhost:1313/ (con borradores).

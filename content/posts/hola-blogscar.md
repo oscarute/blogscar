@@ -1,6 +1,6 @@
 ---
 title: "Hola, Blogscar"
-date: 2026-12-01T20:00:00+01:00
+date: 2026-12-01T12:00:00+01:00
 draft: false
 tags: ["meta"]
 summary: "Qué es este blog y qué voy a contar aquí."

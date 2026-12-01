@@ -29,7 +29,7 @@ buildDrafts = false
     pageRef = "/posts"
     weight = 10
   [[menu.main]]
-    name = "Etiquetas"
+    name = "Tags"
     pageRef = "/tags"
     weight = 20
   [[menu.main]]

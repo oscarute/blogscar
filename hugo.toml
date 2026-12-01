@@ -26,13 +26,13 @@ buildDrafts = false
 [menu]
   [[menu.main]]
     name = "Posts"
-    url = "/posts/"
+    pageRef = "/posts"
     weight = 10
   [[menu.main]]
     name = "Etiquetas"
-    url = "/tags/"
+    pageRef = "/tags"
     weight = 20
   [[menu.main]]
     name = "Buscar"
-    url = "/search/"
+    pageRef = "/search"
     weight = 30

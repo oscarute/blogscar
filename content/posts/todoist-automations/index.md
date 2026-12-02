@@ -41,6 +41,12 @@ Con dos automatizaciones he pasado esa revisión a Todoist: cada vez que llega u
 
 Si en mi Google Calendar hay una reunión antes de cierta hora, se crea una tarea en Todoist el día anterior para cambiar la alarma, porque me tocará viajar y levantarme antes. Es una tontería, y es la que más me ha evitado sustos.
 
+### Así se ve en el historial
+
+Todoist guarda cada ejecución, y ahí se comprueba que todo ha salido bien. Esta captura es de un día real: la nueva PR se convierte en tarea, al completarla se hace el merge, y la tarea de cambiar la alarma se completa sola a su hora. Tapé el título de la PR porque menciona a un cliente.
+
+![Historial de ejecuciones de Todoist Automations: de una nueva PR a una tarea y, al completarla, al merge en GitHub, y la tarea de cambiar la alarma](ejecuciones.png "Historial de ejecuciones en Todoist Automations")
+
 ## Lo que hay que saber antes de empezar
 
 - **Rara vez funciona a la primera.** Hay que probar, ver qué falla, ajustar y repetir hasta que queda bien. Es normal: la herramienta está en beta.

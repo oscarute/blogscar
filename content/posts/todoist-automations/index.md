@@ -12,7 +12,7 @@ Todoist Automations permite que Todoist haga cosas por ti en otras herramientas,
 
 A la hora de montar una automatización, cada conexión puede servir para una de dos cosas:
 
-- **Conexión para acciones:** la automatización hace algo en otra herramienta, como crear un evento, enviar un mensaje o abrir una pull request.
+- **Conexión para acciones:** la automatización hace algo en otra herramienta, como crear un evento, enviar un mensaje o abrir una pull request (PR).
 - **Conexión para actualizaciones:** la otra herramienta avisa de que ha pasado algo, como un correo que llega o una PR nueva, y eso pone en marcha la automatización.
 
 Casi todo lo que he hecho combina las dos: algo ocurre fuera, Todoist lo recoge y actúa.

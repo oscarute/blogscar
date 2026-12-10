@@ -19,7 +19,7 @@ No he apagado la memoria de los chats: ha cambiado de papel. Ahora sirve para ca
 
 ## Cómo lo he organizado
 
-Una página raíz, **OscarGPT**, y una subpágina por tema. Esta es la raíz tal como la ve el asistente:
+Una página raíz, **OscarGPT**, y una subpágina por tema (perfil, hogar, cine, deporte, cocina, juegos, libros, proyectos, tareas en Todoist y decisiones). Esta es la cabecera de la raíz tal como la ve el asistente:
 
 ![Página raíz de OscarGPT en Notion: una nota inicial y el índice "Cómo leer" con enlaces a Perfil, Hogar y tecnología, Cine y Series, Deporte, Cocina, Juegos, Libros, Proyectos y Decisiones](oscargpt.png "La página raíz de OscarGPT")
 
@@ -27,7 +27,13 @@ La raíz hace de índice y de reglamento. Las piezas que más trabajo me han aho
 
 - **Una nota inicial** que dice para qué sirve la página y qué hacer si falta algo: preguntar, no suponer.
 - **"Cómo leer":** un orden de lectura con enlaces. Empieza por el perfil y salta al tema que toque.
-- **Reglas de escritura:** un tema, una página; el estado actual se reescribe, las decisiones solo se añaden y llevan fecha; lo que propone la IA va marcado como propuesta hasta que lo confirmo.
+- **Reglas de escritura**, que son las que evitan que se pudra:
+  - Un tema, una página: no se duplica, se enlaza.
+  - Las decisiones solo se añaden, nunca se editan ni se borran.
+  - El estado actual sí se reescribe.
+  - Fechas en formato ISO (2026-12-10).
+  - Hechos frente a propuestas: lo que propone la IA va marcado como "Propuesta" hasta que yo lo confirmo.
+  - Si no sabe dónde va algo, a la Bandeja con fecha.
 - **"Qué NO va aquí":** credenciales, datos médicos o financieros y documentos completos. Se enlazan, no se copian.
 - **Un mapa de fuentes:** qué vive dónde (tareas, entrenos, series, documentos, archivo). Así la IA sabe a quién preguntar en lugar de inventar.
 - **Una bandeja** para lo que la IA no sabe clasificar, y **una auditoría semanal** que revisa la salud del conjunto y me da puntuaciones y mejoras.

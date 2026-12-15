@@ -10,7 +10,7 @@ Muse llegó a España el 7 de diciembre y lo empecé a usar al día siguiente. E
 
 ![Pep, el asistente de Muse que he personalizado, un peluche azul sobre un escritorio con portátil, café y notas](pep.png "Pep, mi Muse")
 
-Le puse nombre: **Pep**. Elegí un avatar de peluche azul (yo habría preferido un gato) y, tras mi primera llamada de voz, le cambié la voz por una más juvenil. Parece una tontería, pero se agradece que se pueda personalizar.
+Al empezar, Muse me ofreció tres nombres para elegir, lo que me recordó a la elección del primer Pokémon, y me decanté por **Pep**. Elegí un avatar de peluche azul (yo habría preferido un gato) y, tras mi primera llamada de voz, le cambié la voz por una más juvenil. Parece una tontería, pero se agradece que se pueda personalizar.
 
 ## La idea que lo cambia todo
 

@@ -51,11 +51,16 @@ Un agente con tanto acceso necesita que le pongas límites, y Pep los ha respeta
 
 - Un día le pedí que no me mandara más consejos, y fue solo ese día.
 - Rechacé conectar mi calendario al panel por ahora, y no ha insistido.
-- Le dije que no hiciera seguimiento de los correos de una plataforma de citas.
 
 Un "de momento no" cierra la propuesta. Es menos común de lo que debería en cualquier software.
 
 También ajusté su feed de contenidos con mis intereses y exclusiones; cuando apareció una publicación que me ofrecía comprar algo que ya tengo, corregí la instrucción y la retiró.
+
+## Lo diferencial: conectarlo a la app Salud del iPhone
+
+Lo que más me ha llamado la atención es que Muse se puede conectar a la app Salud del iPhone. No lo he visto en Claude ni en los otros asistentes que uso. Le pedí que analizara mis patrones de sueño y el resultado fue un análisis más profundo que el que me da Apple: no se queda en las cifras de cada noche, sino que busca tendencias y las relaciona con mis rutinas.
+
+Es también el permiso más delicado que he dado. Los datos de salud son de los más sensibles que existen, así que aquí más que nunca: concede solo lo que necesites, revisa qué ve el agente y desconéctalo cuando no lo uses (recuerda que desconectar no siempre borra lo ya utilizado).
 
 ## Lo que no funcionó
 

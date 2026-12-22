@@ -4,6 +4,10 @@ date: 2026-12-22T12:00:00+01:00
 draft: false
 tags: ["mcp", "ia", "agentes", "claude", "automatización"]
 summary: "Un asistente de IA sabe mucho, pero no sabe nada de lo tuyo ni puede hacer nada por ti. Los conectores (MCP) son lo que cambia eso: qué son, qué hago con ellos y qué precauciones tomo."
+cover:
+  image: "conectores.png"
+  alt: "Claude en el centro, conectado por MCP a herramientas de comunicación, conocimiento, automatización, contenido y día a día"
+  relative: true
 ---
 
 Un asistente de IA sin conectores es como fichar a alguien brillante y dejarle en una sala sin teléfono, sin ordenador y sin llaves. Puede opinar sobre casi cualquier cosa, pero no sabe qué tienes en la agenda ni puede mover un archivo. Tú haces de recadero: copias, pegas, le explicas el contexto y luego ejecutas a mano lo que te propone.

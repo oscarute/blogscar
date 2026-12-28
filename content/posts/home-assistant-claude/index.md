@@ -1,6 +1,6 @@
 ---
 title: "De «Alexa, apaga las luces» a una casa que decide sola: Home Assistant y Claude"
-date: 2026-12-29T00:05:00+01:00
+date: 2026-12-29T08:00:00+01:00
 draft: false
 tags: ["home-assistant", "domótica", "claude", "mcp", "nas", "automatización"]
 summary: "Tras años con Alexa y altavoces Sonos por casa, he montado Home Assistant en el NAS y lo he conectado a Claude por MCP. Las primeras automatizaciones, y lo que he aprendido por el camino."

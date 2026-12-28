@@ -6,7 +6,7 @@ tags: ["home-assistant", "domótica", "claude", "mcp", "nas", "automatización"]
 summary: "Tras años con Alexa y altavoces Sonos por casa, he montado Home Assistant en el NAS y lo he conectado a Claude por MCP. Las primeras automatizaciones, y lo que he aprendido por el camino."
 cover:
   image: "home-assistant.png"
-  alt: "Home Assistant en el centro, conectado por MCP a Claude y a los sistemas de casa: Sonos, Philips Hue, TV LG, Plex, Nest, Roborock, Home Connect, iPhone y un PC con Windows"
+  alt: "Home Assistant en el centro, conectado por MCP a Claude y a los sistemas de casa: Sonos, Philips Hue, TV LG, Plex, Nest, Roborock, Home Connect y iPhone"
   relative: true
 ---
 

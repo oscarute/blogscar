@@ -22,7 +22,8 @@ Cualquiera de estas dos vías vale; la web se reconstruye sola al hacer merge a 
    Después, *Commit changes → Create a new branch* y abrir la PR.
 
 Notas:
-- La `date` no puede ser futura: Hugo oculta los posts con fecha posterior al momento del build.
+- Se puede poner una `date` futura para programar un post: Hugo lo oculta hasta esa fecha y la web se regenera cada día sobre las 8:07 (hora de Madrid). Para que salga ese mismo día, la hora debe ser anterior (por ejemplo, las 08:00).
+- GitHub puede retrasar la ejecución programada, y la desactiva tras 60 días sin actividad en el repo (se reactiva en la pestaña *Actions*).
 - `draft: true` oculta el post hasta que se cambie a `false`.
 - Imágenes: dejarlas junto al post (`content/posts/mi-post/captura.png`) y enlazarlas solo por el nombre del fichero.
 

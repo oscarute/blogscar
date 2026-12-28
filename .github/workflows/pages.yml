@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Regeneración diaria: publica los posts cuya fecha ya ha llegado.
+  schedule:
+    - cron: '7 8 * * *'
+      timezone: 'Europe/Madrid'
 
 permissions:
   contents: read
